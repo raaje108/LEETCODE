@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/raaje108/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0046-permutations](https://github.com/raaje108/DSA/tree/master/0046-permutations) |
+| [0052-n-queens-ii](https://github.com/raaje108/DSA/tree/master/0052-n-queens-ii) |
 | [0216-combination-sum-iii](https://github.com/raaje108/DSA/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/raaje108/DSA/tree/master/0494-target-sum) |
 ## Greedy
@@ -407,4 +408,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1934-confirmation-rate](https://github.com/raaje108/DSA/tree/master/1934-confirmation-rate) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/raaje108/DSA/tree/master/1978-employees-whose-manager-left-the-company) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/raaje108/DSA/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/raaje108/DSA/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
